@@ -1,3 +1,4 @@
+- [2025 유튜브 성공 전략 종합 가이드](https://wawhwfmn.gensparkspace.com/), [refer](https://notebooklm.google.com/notebook/3c5c8610-f421-4ba6-a8b1-0ffd0d6aea84)
 ## 📊 Executive Summary
 
 2025년 유튜브는 더 이상 단순한 영상 플랫폼이 아닌 **체계적인 비즈니스**로 접근해야 합니다. 핵심은 시청자 인게이지먼트(AE) 기반의 Pull 알고리즘 이해와 LLM 적용으로 인한 질적 콘텐츠의 중요성 증대입니다.
